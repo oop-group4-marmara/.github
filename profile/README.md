@@ -12,3 +12,16 @@ Integration Lead: Çağatay Kağan Atalay
 Modelling Lead: Ahmad Azizi
 
 Developers: Ali Eren Şimşir, Cihangir Yaman
+
+
+## Iteration 2
+
+Iteration Lead: Mesut Ahmet Travacı
+
+Quality Lead:
+
+Integration Lead:
+
+Modelling Lead:
+
+Developers:
