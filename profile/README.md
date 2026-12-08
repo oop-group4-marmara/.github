@@ -18,10 +18,10 @@ Developers: Ali Eren Şimşir, Cihangir Yaman
 
 Iteration Lead: Mesut Ahmet Travacı
 
-Quality Lead:
+Quality Lead: Cihangir Yaman
 
-Integration Lead:
+Integration Lead: Ibrahim Kabadayı
 
-Modelling Lead:
+Modelling Lead: Ali Eren Şimşir
 
-Developers:
+Developers: Ahmad Azizi, Çağatay Kağan Atalay
