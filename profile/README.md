@@ -20,8 +20,21 @@ Iteration Lead: Mesut Ahmet Travacı
 
 Quality Lead: Cihangir Yaman
 
-Integration Lead: Ibrahim Kabadayı
+Integration Lead: İbrahim Kabadayı
 
 Modelling Lead: Ali Eren Şimşir
 
 Developers: Ahmad Azizi, Çağatay Kağan Atalay
+
+
+## Iteration 3
+
+Iteration Lead: Çağatay Kağan Atalay
+
+Quality Lead: Mesut Ahmet Travacı
+
+Integration Lead: Ahmad Azizi
+
+Modelling Lead: Cihangir Yaman
+
+Developers: Ali Eren Şimşir, İbrahim Kabadayı
